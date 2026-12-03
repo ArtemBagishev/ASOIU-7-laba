@@ -1,0 +1,9 @@
+using System;
+using System.Collections.Generic;
+
+public class Queue<T> : IEnumerable<T>
+{
+    public void EnqueueSpecialnyi(T value)
+    {
+    }
+}
